@@ -1,0 +1,591 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+
+<title>المهندس Ahmed khalaf | الموقع الرسمي</title>
+
+<meta name="description" content="الموقع الرسمي للمهندس أحمد خلف - Gaming, Streaming, Video Editing and Graphic Design.">
+
+<style>
+:root {
+  --black: #090909;
+  --dark: #121212;
+  --card: #181818;
+  --red: #e32636;
+  --red-dark: #a31325;
+  --orange: #ff792e;
+  --white: #ffffff;
+  --gray: #aaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  min-height: 75px;
+  padding: 12px 7%;
+  background: #0d0d0d;
+  border-bottom: 1px solid #252525;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  direction: ltr;
+  font-size: 21px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 13px;
+}
+
+nav a {
+  color: #bbb;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background:
+    radial-gradient(ellipse at 85% 40%,
+    #4a101820, transparent 55%);
+}
+
+.hero-content {
+  max-width: 590px;
+}
+
+.eyebrow {
+  color: var(--orange);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.engineer {
+  display: block;
+  color: var(--white);
+  font-size: 23px;
+  margin-top: 15px;
+}
+
+.hero h1 {
+  direction: ltr;
+  text-align: right;
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.2;
+  margin: 8px 0 18px;
+  white-space: nowrap;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  color: var(--gray);
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 23px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.primary {
+  background: var(--red);
+}
+
+.primary:hover {
+  background: var(--red-dark);
+}
+
+.secondary {
+  border: 1px solid #555;
+}
+
+.secondary:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+/* PROFILE */
+
+.profile {
+  width: 290px;
+  height: 350px;
+  flex-shrink: 0;
+  border: 2px solid var(--red);
+  border-radius: 15px;
+  background:
+    radial-gradient(circle at center, #54121e, #171717 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 35px #e3263620;
+}
+
+.profile .em {
+  font-size: 75px;
+  font-weight: bold;
+  color: var(--red);
+  direction: ltr;
+}
+
+.profile small {
+  color: #ccc;
+  letter-spacing: 2px;
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.section-title span {
+  color: var(--red);
+}
+
+.description {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  color: var(--gray);
+  font-size: 15px;
+}
+
+/* ABOUT */
+
+.about-box {
+  background: var(--dark);
+  border-right: 3px solid var(--red);
+  padding: 28px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: auto;
+  text-align: right;
+}
+
+.about-box p {
+  color: #ccc;
+}
+
+/* SERVICES */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  text-align: right;
+  background: var(--card);
+  border: 1px solid #252525;
+  border-bottom: 3px solid var(--red-dark);
+  border-radius: 9px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-bottom-color: var(--orange);
+}
+
+.card .symbol {
+  font-size: 30px;
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.card p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* SOCIAL */
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.socials a {
+  background: var(--card);
+  padding: 10px 23px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.socials a:hover {
+  background: var(--red-dark);
+  transform: translateY(-3px);
+}
+
+/* CONTACT */
+
+.contact {
+  background:
+    linear-gradient(135deg, #270b10, #111);
+}
+
+.contact-btn {
+  display: inline-block;
+  background: var(--red);
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #888;
+  background: #080808;
+  border-top: 1px solid #252525;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--red);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  header {
+    flex-direction: column;
+    padding: 14px 5%;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 45px 6%;
+  }
+
+  .hero h1 {
+    text-align: center;
+    font-size: clamp(34px, 8vw, 48px);
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .profile {
+    width: 230px;
+    height: 250px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 50px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="logo">
+    AHMED<span> KHALAF</span>
+  </div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#about">عني</a>
+    <a href="#skills">مجالاتي</a>
+    <a href="#social">منصاتي</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      WELCOME TO MY WORLD
+    </div>
+
+    <strong class="engineer">
+      المهندس
+    </strong>
+
+    <h1>
+      AHMED<span> KHALAF</span>
+    </h1>
+
+    <p>
+      أهلاً بيك في عالمي!
+      هنا هتلاقي كل حاجة عني،
+      وعن اهتماماتي ومجالاتي وأعمالي،
+      وكل الطرق اللي تقدر تتواصل معايا من خلالها.
+    </p>
+
+    <div class="buttons">
+
+      <a href="#skills" class="btn primary">
+        اكتشف عالمي
+      </a>
+
+      <a href="#contact" class="btn secondary">
+        تواصل معي
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- PERSONAL PHOTO PLACEHOLDER -->
+
+  <div class="profile">
+    <div class="em">AK</div>
+    <small>AHMED KHALAF</small>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+  <h2 class="section-title">
+    مين هو <span>المهندس أحمد خلف؟</span>
+  </h2>
+
+  <p class="description">
+    تعرف عليّ وعلى اهتماماتي ورحلتي.
+  </p>
+
+  <div class="about-box">
+
+    <p>
+      أنا أحمد خلف، شغوف بعالم التكنولوجيا
+      وصناعة المحتوى والإبداع الرقمي.
+      أهتم بالجيمينج والبث المباشر،
+      وتحرير الفيديوهات والتصميم الجرافيكي.
+      أعمل باستمرار على تطوير مهاراتي،
+      واكتساب خبرات جديدة وتحويل أفكاري
+      إلى مشاريع وأعمال إبداعية.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="section" id="skills">
+
+  <h2 class="section-title">
+    MY <span>WORLD</span>
+  </h2>
+
+  <p class="description">
+    المجالات التي أهتم بها وأعمل على تطوير نفسي فيها.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🎮</div>
+      <h3>Gaming</h3>
+      <p>
+        الألعاب وعالم الجيمينج
+        ومشاركة التجارب والمحتوى.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎥</div>
+      <h3>Streaming</h3>
+      <p>
+        البث المباشر والتفاعل
+        مع الجمهور وصناعة المحتوى.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎬</div>
+      <h3>Video Editing</h3>
+      <p>
+        تحرير الفيديوهات والمونتاج
+        وصناعة المشاهد الإبداعية.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎨</div>
+      <h3>Graphic Design</h3>
+      <p>
+        التصميم الجرافيكي
+        والتصميمات البصرية.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section class="section" id="social">
+
+  <h2 class="section-title">
+    FIND <span>ME</span>
+  </h2>
+
+  <p class="description">
+    تابع حساباتي ومنصاتي المختلفة.
+  </p>
+
+  <div class="socials">
+
+    <a href="https://youtube.com/@eng.ahmedkh?si=fVAti6sfgQh0mEAx"
+       target="_blank" rel="noopener noreferrer">
+      YouTube
+    </a>
+
+    <a href="https://www.facebook.com/profile.php?id=61557292853453"
+       target="_blank" rel="noopener noreferrer">
+      Facebook
+    </a>
+
+    <a href="https://www.instagram.com/rebelam8?gwpx=bzJvejdleXY4a3Zn"
+       target="_blank" rel="noopener noreferrer">
+      Instagram
+    </a>
+
+    <a href="https://x.com/ABION8MASR"
+       target="_blank" rel="noopener noreferrer">
+      X
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+  <h2 class="section-title">
+    LET'S <span>CONNECT</span>
+  </h2>
+
+  <p class="description">
+    عندك استفسار أو حابب تتعاون معايا؟
+    يسعدني تواصلك.
+  </p>
+
+  <a href="#social" class="contact-btn">
+    تواصل معي
+  </a>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  © 2026
+  <span>المهندس Ahmed khalaf</span>
+  - All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
